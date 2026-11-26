@@ -1,0 +1,307 @@
+
+/* PALETA DE COLORES */
+:root {
+  --color-negro: #000000;
+  --color-bordó: #6a040f;  /* Un bordó oscuro */
+  --color-plateado: #C0C0C0; /* Plateado */
+  --color-hueso: #f5f5dc;    /* Un blanco "hueso" */
+  
+  --color-negro-transparente: rgba(10, 10, 10, 0.9);
+}
+
+/* IMAGEN DE FONDO GLOBAL */
+body {
+  background-image: url('../IMG/fondo-oscuro.jpg'); 
+  background-size: cover;          
+  background-repeat: no-repeat;    
+  background-attachment: fixed;    
+  background-position: center center; 
+  background-color: var(--color-negro);
+}
+
+/* CAPA OSCURA */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(122, 121, 121, 0.5); /* Velo negro al 70% */
+  z-index: -1; 
+}
+
+/* (Tema Claro) */
+body {
+  --bs-body-color: var(--color-hueso);      
+  --bs-body-bg: transparent;               
+  --bs-emphasis-color: var(--color-hueso);
+  --bs-secondary-color: var(--color-plateado);
+  --bs-tertiary-color: var(--color-plateado);
+}
+
+/* ESTILOS DE COMPONENTES  */
+.navbar,
+.offcanvas,
+.card,
+footer,
+.modal-content {
+  background-color: var(--color-negro-transparente) !important;
+  border: 1px solid rgba(192, 192, 192, 0.2); 
+  color: var(--color-hueso); 
+}
+
+/* Contenido principal*/
+main {
+  background-color: transparent; 
+  box-shadow: none;              
+  padding-top: 100px; /* Espacio para el header fijo */
+}
+
+/* Títulos y Texto */
+h1, h2, h3, h4, h5,
+.display-4, .display-5,
+.lead,
+.card-title,
+.card-text {
+  color: var(--color-hueso) !important;
+}
+
+p, .text-muted, .small {
+  color: var(--color-plateado) !important;
+}
+
+/* Botones y Links */
+a {
+  color: var(--color-plateado);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--color-hueso);
+}
+.breadcrumb-item a {
+  color: var(--color-bordó) !important;
+  font-weight: bold;
+}
+
+.btn-dark {
+  background-color: var(--color-bordó) !important;
+  border-color: var(--color-bordó) !important;
+  color: var(--color-hueso) !important;
+}
+.btn-dark:hover {
+  background-color: #9a0612 !important; 
+  border-color: #9a0612 !important;
+}
+.btn-outline-dark {
+  color: var(--color-plateado) !important;
+  border-color: var(--color-plateado) !important;
+}
+.btn-outline-dark:hover {
+  background-color: var(--color-plateado) !important;
+  border-color: var(--color-plateado) !important;
+  color: var(--color-negro) !important;
+}
+.btn-secondary {
+  background-color: #444;
+  border-color: #555;
+}
+.btn-close {
+  filter: invert(1) grayscale(100%) brightness(200%);
+}/
+/*FORMULARIOS (Login / Registro)*/
+.form-control {
+  background-color: var(--color-bordó) !important;    /* Fondo color hueso*/
+  border-color: var(--color-plateado);
+  color: var(--color-negro) !important;              /* TEXTO NEGRO */
+}
+.form-control:focus {
+  background-color: #ffffff !important; /* Un blanco más brillante al hacer foco */
+  border-color: var(--color-bordó);
+  color: var(--color-negro) !important;
+  box-shadow: 0 0 0 0.25rem rgba(106, 4, 15, 0.5); /* Sombra bordó */
+}
+
+/* Para las etiquetas flotantes de Bootstrap */
+.form-floating > .form-control::placeholder {
+    color: transparent;
+}
+.form-floating > .form-label {
+    color: var(--color-negro) !important; 
+}
+/* Color de la etiqueta cuando "flota" (sube) */
+.form-floating > .form-control:focus ~ .form-label,
+.form-floating > .form-control:not(:placeholder-shown) ~ .form-label {
+    color: var(--color-bordó) !important; 
+}
+
+.form-check-label {
+   color: var(--color-hueso); /* Texto "Recordarme" */
+}
+
+/* Arreglo para Google Form (en contacto.html) */
+.iframe-container-light {
+  background-color: var(--color-hueso);
+  padding: 8px; /* Un pequeño borde */
+  border-radius: 8px;
+  border: 1px solid var(--color-plateado);
+}
+.iframe-container-light iframe {
+  border-radius: 4px; /* Redondea el iframe de adentro */
+}
+
+/* Estilos del Acordeón (Sidebar y Offcanvas) */
+.accordion-button {
+  background-color: var(--color-negro-transparente);
+  color: var(--color-hueso);
+}
+.accordion-button:not(.collapsed) {
+  background-color: var(--color-bordó);
+  color: var(--color-hueso);
+  box-shadow: none;
+}
+.accordion-button:focus {
+  box-shadow: 0 0 0 0.25rem rgba(192, 192, 192, 0.5);
+}
+.accordion-body {
+  padding: 0;
+}
+.list-group-item.list-group-item-action {
+  background-color: transparent;
+  color: var(--color-plateado);
+  padding-left: 2.5rem; 
+  border: none;
+}
+.list-group-item.list-group-item-action:hover {
+  color: var(--color-hueso);
+}
+.list-group-item.list-group-item-action.active {
+  font-weight: bold;
+  color: var(--color-hueso);
+  background-color: var(--color-bordó); 
+}
+
+/* Estilos de los "swatches" de color */
+.color-swatch {
+  display: inline-block;  /* (Para que se pongan uno al lado del otro) */
+  width: 30px;        
+  height: 30px;        
+  border-radius: 50%;     /* (Los hace círculos) */
+  border: 2px solid var(--color-plateado); /* Borde plateado */
+  margin-right: 5px;
+  cursor: pointer;
+  /* Sombra sutil para que resalte sobre el fondo */
+  box-shadow: 0 1px 3px rgba(0,0,0,0.3); 
+}
+.color-swatch:hover {
+  border-color: var(--color-hueso); /* Borde hueso al pasar el mouse */
+  transform: scale(1.1);
+  transition: transform 0.2s ease;
+}
+
+/* Estilos Carrusel de Producto */
+.product-carousel-item img { 
+  width: 100%; 
+  height: 500px; 
+  object-fit: cover; 
+  border-radius: .375rem; 
+}
+   .bg-light .form-label {
+    color: var(--color-negro) !important; 
+  }
+
+/* Selección de Talles     */
+
+/* fondo claro y texto negro a la caja del <select> */
+.form-select {
+  background-color: var(--color-hueso) !important;
+  color: var(--color-negro) !important;
+  border-color: var(--color-plateado);
+}
+
+.form-select:focus {
+  border-color: var(--color-bordó);
+  box-shadow: 0 0 0 0.25rem rgba(106, 4, 15, 0.5);
+}
+
+/* las <option> tengan texto negro */
+.form-select option {
+  background-color: var(--color-hueso);
+  color: var(--color-negro);
+}
+
+/*FOOTER                    */
+/* Cambia el color de los títulos "Contacto" y "Síguenos" */
+footer h5 {
+  color: var(--color-bordó) !important;
+  font-weight: bold; 
+}
+
+/*links del footer  */
+footer .list-unstyled a {
+   color: var(--color-bordó) !important;
+   text-decoration: none; 
+}
+
+/* Al pasar el mouse, se ponen color hueso para que se note */
+footer .list-unstyled a:hover {
+   color: var(--color-hueso) !important;
+   text-decoration: underline; /* Agrega subrayado en hover */
+}
+
+/*el copyright en color plateado */
+footer p.text-muted {
+  color: var(--color-plateado) !important;
+}
+
+/*  CORRECCIÓN PARA TEXTO DE NAVBAR (MODO OSCURO)        */
+
+/* Fuerza los links "Inicio", "Login" a ser claros */
+.navbar-light .navbar-nav .nav-link {
+  color: var(--color-plateado) !important;
+}
+.navbar-light .navbar-nav .nav-link:hover {
+  color: var(--color-hueso) !important;
+}
+/* Fuerza el link activo a ser blanco/hueso */
+.navbar-light .navbar-nav .nav-link.active {
+  color: var(--color-hueso) !important;
+  font-weight: bold;
+}
+
+/* Cambia el color del ícono hamburguesa (toggler) */
+.navbar-light .navbar-toggler-icon {
+  /* Filtro para invertir el color del SVG de Bootstrap */
+  filter: invert(1) grayscale(100%) brightness(200%);
+}
+    
+/* Arregla el botón ☰ del Offcanvas (que tenía clase btn-light) */
+.navbar .btn-light {
+  color: var(--color-plateado);
+  background-color: transparent;
+  border-color: var(--color-plateado);
+}
+.navbar .btn-light:hover {
+  color: var(--color-negro);
+  background-color: var(--color-plateado);
+  border-color: var(--color-plateado);
+}
+
+/* CORRECCIÓN DE COLOR PARA CÓDIGO DE PREMIO   */
+#ruleta-resultado h2 {
+  color: var(--color-negro) !important;
+}
+
+/* LINEACIÓN DE ALTURA DE IMÁGENES EN TARJETAS DE PRODUCTO */
+
+.card-img-top {
+  width: 100%;       /* Asegura que la imagen ocupe todo el ancho */
+  height: 300px;     /* Altura fija para todas las imágenes de tarjetas */
+  object-fit: cover; /* Recorta la imagen para que cubra el área sin distorsionarse */
+  border-bottom: 1px solid var(--color-plateado); /* Borde sutil */
+}
+
+ .product-carousel-item img {
+  height: 450px; 
+  object-fit: cover;
+} 

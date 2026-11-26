@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alto Rango - Top Deportivo "MINIMAL"</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="CSS/custom.css">
+  
+  </head>
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm fixed-top">
+      <div class="container">
+        
+        <button class="btn btn-light me-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuOffcanvas" aria-controls="menuOffcanvas">
+          <i class="bi bi-list fs-4"></i>
+        </button>
+        
+        <a class="navbar-brand" href="index.html">
+          <img src="IMG/logo.png" alt="Logo Alto Rango" style="height: 40px;">
+        </a>
+
+        <button class="navbar-toggler" type="button" 
+                data-bs-toggle="collapse" 
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav" 
+                aria-expanded="false" 
+                aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Inicio</a>
+            </li>
+            
+            <li class="nav-item">
+              <a class="nav-link" href="login.html">Login / Registro</a>
+            </li>
+            
+            <li class="nav-item">
+              <a class="nav-link btn btn-dark text-white ms-lg-2 px-3" href="contacto.html">Contacto</a>
+            </li>
+          </ul>
+        </div> 
+      </div> 
+    </nav>
+  </header>
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="menuOffcanvas" aria-labelledby="menuOffcanvasLabel">
+    
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="menuOffcanvasLabel">Categorías</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    
+    <div class="offcanvas-body">
+      <p>Explora todas nuestras líneas de productos.</p>
+      
+      <div class="accordion" id="accordionCategoriasOffcanvas">
+        
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingUrbanOff">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseUrbanOff" aria-expanded="false" aria-controls="collapseUrbanOff">
+              Urban
+            </button>
+          </h2>
+          <div id="collapseUrbanOff" class="accordion-collapse collapse" aria-labelledby="headingUrbanOff" data-bs-parent="#accordionCategoriasOffcanvas">
+            <div class="accordion-body">
+              <div class="list-group list-group-flush">
+                <a href="urban.html" class="list-group-item list-group-item-action">Ver Todo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingSportOff">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSportOff" aria-expanded="true" aria-controls="collapseSportOff">
+              Sport
+            </button>
+          </h2>
+          <div id="collapseSportOff" class="accordion-collapse collapse show" aria-labelledby="headingSportOff" data-bs-parent="#accordionCategoriasOffcanvas">
+            <div class="accordion-body">
+              <div class="list-group list-group-flush">
+                <a href="sport.html" class="list-group-item list-group-item-action">Ver Todo</a>
+                <a href="sport-tops.html" class="list-group-item list-group-item-action active">Tops</a>
+                <a href="sport-bikers.html" class="list-group-item list-group-item-action">Bikers y shorts</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingPersonalizadosOff">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapsePersonalizadosOff" aria-expanded="false" aria-controls="collapsePersonalizadosOff">
+              Personalizados
+            </button>
+          </h2>
+          <div id="collapsePersonalizadosOff" class="accordion-collapse collapse" aria-labelledby="headingPersonalizadosOff" data-bs-parent="#accordionCategoriasOffcanvas">
+            <div class="accordion-body">
+              <div class="list-group list-group-flush">
+                <a href="personalizados.html" class="list-group-item list-group-item-action">Ver Todo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <main class="container" style="padding-top: 100px;">
+    
+    <div class="row g-5">
+      
+      <div class="col-md-6">
+        
+        <div id="productCarousel" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          </div>
+          <div class="carousel-inner shadow-sm">
+            <div class="carousel-item active product-carousel-item">
+              <img src="IMG/sport-top-1.jpg" class="d-block w-100" alt="Top Deportivo Vista 1">
+            </div>
+            <div class="carousel-item product-carousel-item">
+              <img src="IMG/sport-top-1-detalle.jpg" class="d-block w-100" alt="Top Deportivo Vista 2">
+            </div>
+            <div class="carousel-item product-carousel-item">
+              <img src="IMG/sport-top-1-puesta.jpg" class="d-block w-100" alt="Top Deportivo Vista 3">
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+        
+      </div>
+
+      <div class="col-md-6">
+        
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+            <li class="breadcrumb-item"><a href="sport.html">Sport</a></li>
+            <li class="breadcrumb-item"><a href="sport-tops.html">Tops</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Top Deportivo "ECO"</li>
+          </ol>
+        </nav>
+
+        <h1 class="display-4">Top Deportivo "MINIMAL"</h1>
+        
+        <p class="display-5 fw-bold text-dark my-3">$7.300</p>
+        
+        <p class="lead">
+          Top deportivo de soporte medio, ideal para running o training.
+          Fabricado en microfibra de alta calidad que se seca rápido y no pierde el color.
+          Breteles anchos para mayor comodidad.
+        </p>
+
+        <div class="my-4">
+          <h5 class="mb-2">Colores Disponibles:</h5>
+          <span class="color-swatch" style="background-color: #333;" title="Negro"></span>
+          <span class="color-swatch" style="background-color: #DC143C;" title="Verde"></span>
+          <span class="color-swatch" style="background-color: #4169E1;" title="Azul"></span>
+          <span class="color-swatch" style="background-color: #333;" title="Arrow"></span>
+          <span class="color-swatch" style="background-color: #DC143C;" title="Verde oliva"></span>
+          <span class="color-swatch" style="background-color: #4169E1;" title="Verde elise"></span>
+          <span class="color-swatch" style="background-color: #333;" title="Camel"></span>
+          <span class="color-swatch" style="background-color: #4169E1;" title="Azul cali"></span>
+        </div>
+
+        <div class="my-4">
+            <h5 class="mb-2">Seleccionar Talle:</h5>
+            <select class="form-select w-50" aria-label="Default select example">
+              <option selected>Elegir talle...</option>
+              <option value="1">1/S</option>
+              <option value="2">2/M</option>
+              <option value="3">3/L</option>
+              <option value="1">4/XL</option>
+              <option value="2">5/XXL</option>
+            </select>
+            
+            <a href="#" class="btn btn-link btn-sm p-0 mt-1" data-bs-toggle="modal" data-bs-target="#tallesModal">
+              Ver Guía de Talles
+            </a>
+            
+        </div>
+
+        <a href="#" class="btn btn-dark btn-lg w-100 mt-4" onclick="alert('¡Producto añadido (simulación)!')">
+          Añadir al Carrito
+        </a>
+        <p class="text-muted small text-center mt-2">
+          (Simulación. El carrito no está incluido en este proyecto.)
+        </p>
+
+      </div>
+    </div>
+  </main>
+ 
+  <div class="modal fade" id="tallesModal" tabindex="-1" aria-labelledby="tallesModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        
+        <div class="modal-header">
+          <h5 class="modal-title" id="tallesModalLabel">Guía de Talles (Tops)</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        
+        <div class="modal-body">
+          <p class="text-muted small">Medidas aproximadas de contorno de busto.</p>
+          
+          <table class="table table-striped table-hover">
+            <thead class="table-dark">
+              <tr>
+                <th scope="col">Contorno de Busto</th>
+                <th scope="col">Bajo Busto</th>
+                <th scope="col">Talle</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">80-85 cm</th>
+                <td>60-70 cm</td>
+                <td>Talle 1/S</td>
+              </tr>
+              <tr>
+                <th scope="row">85-90 cm</th>
+                <td>70-80 cm</td>
+                <td>Talle 2/M</td>
+              </tr>
+              <tr>
+                <th scope="row">90-95 cm</th>
+                <td>80-90 cm</td>
+                <td>Talle 3/L</td>
+              </tr>
+              <tr>
+                <th scope="row">95-100 cm</th>
+                <td>90-100 cm</td>
+                <td>Talle 4/XL</td>
+              </tr>
+              <tr>
+                <th scope="row">100-105 cm</th>
+                <td>100-110 cm</td>
+                <td>Talle 5/XXL</td>
+              </tr>
+            </tbody>
+          </table>
+          
+        </div>
+        
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <footer class="bg-light border-top py-5 mt-5">
+    <div class="container">
+      <div class="row text-center text-md-start">
+        
+        <div class="col-md-6 mb-4 mb-md-0">
+          <h5 class="text-uppercase small mb-3">Contacto</h5>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2">
+              <i class="bi bi-telephone-fill me-2" style="color: var(--color-bordó);"></i>
+              <a href="tel:+5493584306161" class="text-decoration-none">+54 9 358 4306161</a>
+            </li>
+            <li class="mb-2">
+              <i class="bi bi-geo-alt-fill me-2" style="color: var(--color-bordó);"></i>
+              <a href="http://googleusercontent.com/maps/google.com/0" target="_blank" rel="noopener noreferrer" class="text-decoration-none">
+                Río Cuarto, Córdoba, Argentina
+              </a>
+            </li>
+          </ul>
+        </div>
+        
+        <div class="col-md-6">
+          <h5 class="text-uppercase small mb-3">Síguenos</h5>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2">
+              <i class="bi bi-instagram me-2" style="color: var(--color-bordó);"></i>
+              <a href="https://www.instagram.com/altorango_r4/" target="_blank" rel="noopener noreferrer" class="text-decoration-none">
+                @altorango_r4
+              </a>
+            </li>
+            <li class="mb-2">
+              <i class="bi bi-whatsapp me-2" style="color: var(--color-bordó);"></i>
+              <a href="https://wa.me/5493584306161" target="_blank" rel="noopener noreferrer" class="text-decoration-none">
+                WhatsApp
+              </a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <hr class="my-4" style="border-color: var(--color-plateado); opacity: 0.3;">
+
+      <div class="text-center">
+        <p class="mb-0 text-muted small">
+          © 2025 Alto Rango. Todos los derechos reservados.
+        </p>
+        <p class="mb-0 text-muted small">
+          Proyecto E.F.I. Programación II.
+        </p>
+      </div>
+
+    </div>
+  </footer>
+  
+</body>
+</html>

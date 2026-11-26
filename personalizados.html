@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alto Rango - Personalizados</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="CSS/custom.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm fixed-top">
+      <div class="container">
+        
+        <button class="btn btn-light me-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuOffcanvas" aria-controls="menuOffcanvas">
+          <i class="bi bi-list fs-4"></i>
+        </button>
+        
+        <a class="navbar-brand" href="index.html">
+          <img src="IMG/logo.png" alt="Logo Alto Rango" style="height: 40px;">
+        </a>
+
+        <button class="navbar-toggler" type="button" 
+                data-bs-toggle="collapse" 
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav" 
+                aria-expanded="false" 
+                aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Inicio</a>
+            </li>
+            
+            <li class="nav-item">
+              <a class="nav-link" href="login.html">Login / Registro</a>
+            </li>
+            
+            <li class="nav-item">
+              <a class="nav-link btn btn-dark text-white ms-lg-2 px-3" href="contacto.html">Contacto</a>
+            </li>
+          </ul>
+        </div> 
+      </div> 
+    </nav>
+  </header>
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="menuOffcanvas" aria-labelledby="menuOffcanvasLabel">
+    
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="menuOffcanvasLabel">Categorías</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    
+    <div class="offcanvas-body">
+      <p>Explora todas nuestras líneas de productos.</p>
+      
+      <div class="accordion" id="accordionCategoriasOffcanvas">
+        
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingUrbanOff">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseUrbanOff" aria-expanded="false" aria-controls="collapseUrbanOff">
+              Urban
+            </button>
+          </h2>
+          <div id="collapseUrbanOff" class="accordion-collapse collapse" aria-labelledby="headingUrbanOff" data-bs-parent="#accordionCategoriasOffcanvas">
+            <div class="accordion-body">
+              <div class="list-group list-group-flush">
+                <a href="urban.html" class="list-group-item list-group-item-action">Ver Todo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingSportOff">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSportOff" aria-expanded="false" aria-controls="collapseSportOff">
+              Sport
+            </button>
+          </h2>
+          <div id="collapseSportOff" class="accordion-collapse collapse" aria-labelledby="headingSportOff" data-bs-parent="#accordionCategoriasOffcanvas">
+            <div class="accordion-body">
+              <div class="list-group list-group-flush">
+                <a href="sport.html" class="list-group-item list-group-item-action">Ver Todo</a>
+                <a href="sport-tops.html" class="list-group-item list-group-item-action">Tops</a>
+                <a href="sport-bikers.html" class="list-group-item list-group-item-action">Bikers y shorts</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingPersonalizadosOff">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapsePersonalizadosOff" aria-expanded="true" aria-controls="collapsePersonalizadosOff">
+              Personalizados
+            </button>
+          </h2>
+          <div id="collapsePersonalizadosOff" class="accordion-collapse collapse show" aria-labelledby="headingPersonalizadosOff" data-bs-parent="#accordionCategoriasOffcanvas">
+            <div class="accordion-body">
+              <div class="list-group list-group-flush">
+                <a href="personalizados.html" class="list-group-item list-group-item-action active">Ver Todo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <main class="container" style="padding-top: 100px;">
+    
+    <h1 class="text-center my-4">Línea Personalizados</h1>
+    <p class="text-center lead mb-5">
+      Soluciones a medida para empresas, egresados y eventos.
+    </p>
+  
+    <div class="row g-4"> 
+  
+      <div class="col-12 col-md-6 col-lg-4">
+        <a href="producto-tazas.html" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="IMG/personalizado-1.jpg" class="card-img-top" alt="Tazas Personalizadas">
+            <div class="card-body">
+              <h5 class="card-title">Tazas Personalizadas</h5>
+              <p class="card-text">Tazas de cerámica o polímero con tu logo o diseño.</p>
+              <p class="card-text fs-5 fw-bold text-dark">Consultar Precio</p>
+            </div>
+          </div>
+        </a>
+      </div> 
+         
+      <div class="col-12 col-md-6 col-lg-4">
+        <a href="producto-remeras-egresados.html" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="IMG/personalizado-3.jpg" class="card-img-top" alt="Remeras Egresados">
+            <div class="card-body">
+              <h5 class="card-title">Remeras de Egresados</h5>
+              <p class="card-text">Diseñamos y estampamos remeras para tu curso.</p> 
+              <p class="card-text fs-5 fw-bold text-dark">Consultar Precio</p>
+            </div>
+          </div>
+        </a>
+      </div> 
+      
+      <div class="col-12 col-md-6 col-lg-4">
+        <a href="producto-buzos-egresados.html" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="IMG/personalizado-4.jpg" class="card-img-top" alt="Buzos Egresados">
+            <div class="card-body">
+              <h5 class="card-title">Buzos de Egresados</h5>
+              <p class="card-text">Buzos canguro o cuello redondo, full print o bordados.</p>
+              <p class="card-text fs-5 fw-bold text-dark">Consultar Precio</p>
+            </div>
+          </div>
+        </a>
+      </div> 
+      
+      <div class="col-12 col-md-6 col-lg-4">
+        <a href="producto-indumentaria-empresa.html" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="IMG/personalizado-5.jpg" class="card-img-top" alt="Indumentaria Empresa">
+            <div class="card-body">
+              <h5 class="card-title">Indumentaria de Empresa</h5>
+              <p class="card-text">Chombas, camisas y camperas con el logo de tu marca.</p>
+              <p class="card-text fs-5 fw-bold text-dark">Consultar Precio</p>
+            </div>
+          </div>
+        </a>
+      </div> 
+      
+      <div class="col-12 col-md-6 col-lg-4">
+        <a href="producto-stickers.html" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="IMG/personalizado-6.jpg" class="card-img-top" alt="Stickers">
+            <div class="card-body">
+              <h5 class="card-title">Stickers y Calcos</h5>
+              <p class="card-text">Calcos en vinilo troquelados de alta durabilidad.</p>
+              <p class="card-text fs-5 fw-bold text-dark">Consultar Precio</p>
+            </div>
+          </div>
+        </a>
+      </div> 
+    
+    </div> </main>
+  
+    <footer class="bg-light border-top py-5 mt-5">
+      <div class="container">
+        <div class="row text-center text-md-start">
+          
+          <div class="col-md-6 mb-4 mb-md-0">
+            <h5 class="text-uppercase small mb-3">Contacto</h5>
+            <ul class="list-unstyled mb-0">
+              <li class="mb-2">
+                <i class="bi bi-telephone-fill me-2" style="color: var(--color-bordó);"></i>
+                <a href="tel:+5493584306161" class="text-decoration-none">+54 9 358 4306161</a>
+              </li>
+              <li class="mb-2">
+                <i class="bi bi-geo-alt-fill me-2" style="color: var(--color-bordó);"></i>
+                <a href="http://googleusercontent.com/maps/google.com/0" target="_blank" rel="noopener noreferrer" class="text-decoration-none">
+                  Río Cuarto, Córdoba, Argentina
+                </a>
+              </li>
+            </ul>
+          </div>
+          
+          <div class="col-md-6">
+            <h5 class="text-uppercase small mb-3">Síguenos</h5>
+            <ul class="list-unstyled mb-0">
+              <li class="mb-2">
+                <i class="bi bi-instagram me-2" style="color: var(--color-bordó);"></i>
+                <a href="https://www.instagram.com/altorango_r4/" target="_blank" rel="noopener noreferrer" class="text-decoration-none">
+                  @altorango_r4
+                </a>
+              </li>
+              <li class="mb-2">
+                <i class="bi bi-whatsapp me-2" style="color: var(--color-bordó);"></i>
+                <a href="https://wa.me/5493584306161" target="_blank" rel="noopener noreferrer" class="text-decoration-none">
+                  WhatsApp
+                </a>
+              </li>
+            </ul>
+          </div>
+  
+        </div>
+  
+        <hr class="my-4" style="border-color: var(--color-plateado); opacity: 0.3;">
+  
+        <div class="text-center">
+          <p class="mb-0 text-muted small">
+            © 2025 Alto Rango. Todos los derechos reservados.
+          </p>
+          <p class="mb-0 text-muted small">
+            Proyecto E.F.I. Programación II.
+          </p>
+        </div>
+  
+      </div>
+    </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+</body>
+</html>
